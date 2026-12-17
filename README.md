@@ -78,13 +78,14 @@ Dado un archivo CSV en el contenedor `cartolas-entrada` con columnas `id_tx,cuen
 
 ### Tabla `MovimientosAuditados`
 
-![Tabla MovimientosAuditados](docs/tabla-movimientos.png)
+<img width="1919" height="950" alt="Cartola_Evidencia_Tablas" src="https://github.com/user-attachments/assets/fbf00839-f241-4ce3-8fe2-ad384db166ae" />
+
 
 
 
 ### Cola `alertas-fraude-bd`
 
-![Cola de alertas](docs/cola-alertas.png)
+<img width="1913" height="951" alt="Cartola_Evidencia_Cola" src="https://github.com/user-attachments/assets/22ce79dc-e101-4aa2-a4a3-faada702e0e0" />
 
 
 
